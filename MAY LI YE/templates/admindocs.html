@@ -1,0 +1,37 @@
+<h2>Client Documents</h2>
+
+<table border="1">
+
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Passport</th>
+<th>ID</th>
+<th>Photo</th>
+</tr>
+
+{% for d in docs %}
+
+<tr>
+
+<td>{{d[1]}}</td>
+
+<td>{{d[2]}}</td>
+
+<td>
+<a href="/uploads/{{d[3]}}" target="_blank">View Passport</a>
+</td>
+
+<td>
+<a href="/uploads/{{d[4]}}" target="_blank">View ID</a>
+</td>
+
+<td>
+<a href="/uploads/{{d[5]}}" target="_blank">View Photo</a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
